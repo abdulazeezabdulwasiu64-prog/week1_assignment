@@ -1,0 +1,9 @@
+.
+..
+backup
+count.txt
+hello.txt
+listing.txt
+notes
+projects
+summary.txt
